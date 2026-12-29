@@ -1,0 +1,11 @@
+
+{
+  "name": "LIFT - Carnet de musculation",
+  "short_name": "LIFT",
+  "description": "Mon suivi personnel de musculation",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f6f4",
+  "theme_color": "#111111",
+  "orientation": "portrait"
+}
